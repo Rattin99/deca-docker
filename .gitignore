@@ -1,0 +1,17 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Data and results
+data/
+results/
+input_images/*
+!input_images/
+TestSamples/examples/results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
